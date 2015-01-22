@@ -1,69 +1,47 @@
-プロジェクト・タイトル
+HelloMapp.データ管理
 ======================
-ここにプロジェクトの概要を書きます。
-行末にスペースを2つ入れると  
-改行されます。
+[HelloMapp.Scraping](https://github.com/iwasawamanabu/hellomapp.scraping)で取得したデータを登録・管理  
+そのほか、ユーザ、各種情報の登録・管理
 
-段落を分けるには、[空行](http://example.com/) を入れます。
+管理データ一覧
+------
+・チェーン店  
+・チェーン店.各店舗  
+・ユーザ  
+・API用トークン
 
 タスク
 ------
-- [x] サーバ側に更新用のAPIを用意する
-- [ ] Markdownを変換するとinput要素が出力されるようにする
-- [ ] チェックボックスをクリックしたときにtextareaの中身を書き換える
-- [ ] textareaが変更されたときにAPIと通信する
+- [x] ユーザ登録
+- [x] 新規データ確認＆登録
+- [x] 更新データ確認＆登録
+- [ ]更新情報比較 
+- [ ] 更新対象アラート表示
+- [ ] 登録済みデータ確認＆修正
+- [ ] データ削除1
+- [ ] 登録時メール配信
+- [x] 登録店舗リスト返却API
+- [ ] 緯度経度付リクエスト返却API（アプリから呼び出し）
+- [ ] 画面レイアウト調整（いわタスク）
+- [ ] 登録画面チェックボックスJS処理（いわタスク）
 
-使い方
+テスト用id, pass, token
 ------
-### インライン ###
-インラインのコードは、**バッククォート** (`` ` ``) で囲みます。
+id : test@test.test  
+pw : test  
+token : def4a0c67c2eaeb71767a76c97520432
 
-### ブロックレベル ###
-    <script type="text/javascript" src="jquery.min.js"></script>
-    <script type="text/javascript">
-    $(function() {
-        alert($); /* 先頭に4文字のスペース、
-                     もしくはタブを挿入します */
-    });
-    </script>
 
-パラメータの解説
-----------------
-リストの間に空行を挟むと、それぞれのリストに `<p>` タグが挿入され、行間が
-広くなります。
-
-    def MyFunction(param1, param2, ...)
-
-+   `param1` :  
-    _パラメータ1_ の説明
-
-+   `param2` :  
-    _パラメータ2_ の説明
-
-関連情報
---------
-### リンク、ネストしたリスト
-1. [リンク1](http://example.com/ "リンクのタイトル")
-    * ![画像1](http://github.com/unicorn.png "画像のタイトル")
-2. [リンク2][link]
-    - [![画像2][image]](https://github.com/)
-
-  [link]: http://example.com/ "インデックス型のリンク"
-  [image]: http://github.com/github.png "インデックス型の画像"
-
-### 引用、ネストした引用
-> これは引用です。
-> 
-> > スペースを挟んで `>` を重ねると、引用の中で引用ができますが、
-> > GitHubの場合、1行前に空の引用が無いと、正しくマークアップされません。
-
-ライセンス
-----------
-Copyright &copy; 2011 xxxxxx  
-Licensed under the [Apache License, Version 2.0][Apache]  
-Distributed under the [MIT License][mit].  
-Dual licensed under the [MIT license][MIT] and [GPL license][GPL].
-
-[Apache]: http://www.apache.org/licenses/LICENSE-2.0
-[MIT]: http://www.opensource.org/licenses/mit-license.php
-[GPL]: http://www.gnu.org/licenses/gpl.html
+URL一覧
+------
+ユーザ登録  
+[http://hellomapp.t39.jp/App/users/signup](http://hellomapp.t39.jp/App/users/signup)  
+  
+ログアウト  
+[http://hellomapp.t39.jp/App/users/logout](http://hellomapp.t39.jp/App/users/logout)  
+  
+データアップロード  
+[http://hellomapp.t39.jp/App/work_stores/upload_json](http://hellomapp.t39.jp/App/work_stores/upload_json)  
+  
+登録店舗リスト返却API  
+[http://hellomapp.t39.jp/App/apis/store_list.json?msid=1&t=def4a0c67c2eaeb71767a76c97520432](http://hellomapp.t39.jp/App/apis/store_list.json?msid=1&t=def4a0c67c2eaeb71767a76c97520432)
